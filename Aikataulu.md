@@ -47,7 +47,7 @@
    * Viikkoraportti numero 5
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
-   * Toinen vertaisarviointi tehtynä
+   * Toinen vertaisarviointi tehtynä (vertaisarvioinnin dl ke 30.8. klo 11)
 
 # Viikko 6:
 
