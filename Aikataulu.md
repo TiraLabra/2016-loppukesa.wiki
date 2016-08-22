@@ -30,7 +30,7 @@
     * Testaus: Koodin *kattava* yksikkötestaus.
 
 # Viikko 4:
-* Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
+* Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen (tiistaina)
 
 * Palautus 4: maanantai 22.8. klo 11:00
     * Ensimmäinen vertaisarviointi tehtynä
