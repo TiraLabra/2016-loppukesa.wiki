@@ -51,7 +51,7 @@
 
 # Viikko 6:
 
-* Demotilaisuus.
+* Demotilaisuus perjantaina 2.9. klo 12-14 luokassa B119.
 
 # LOPULLINEN PALAUTUS maanantai 5.9. klo 11:00
 * Dokumentaatio: 
